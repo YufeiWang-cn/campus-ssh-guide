@@ -6,3 +6,11 @@
 /docs/*
 !/docs/guide.md
 !/docs/guide.pdf
+!/docs/preview/
+/docs/preview/*
+!/docs/preview/cover.png
+!/docs/preview/cover-mobile.png
+!/docs/preview/page-1.png
+!/docs/preview/page-2.png
+!/docs/preview/page-3.png
+!/docs/preview/page-4.png
