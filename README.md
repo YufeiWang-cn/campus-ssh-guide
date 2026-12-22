@@ -19,7 +19,7 @@
 
 ## 逐页阅读
 
-点击页标题即可展开或收起。要复制配置，请打开[网页版教程](docs/guide.md)。
+四页讲义已全部展开，向下滚动即可连续阅读。需要复制命令时，请打开[网页版教程](docs/guide.md)。
 
 <details open>
 <summary><strong>第 1 页　连接原理与准备条件</strong></summary>
@@ -28,21 +28,21 @@
 
 </details>
 
-<details>
+<details open>
 <summary><strong>第 2 页　安装 Tailscale，准备 SSH 密钥</strong></summary>
 
 ![两台 Windows 电脑的联网检查、密钥生成和 OpenSSH 安装步骤](docs/preview/page-2.png)
 
 </details>
 
-<details>
+<details open>
 <summary><strong>第 3 页　设置校内跳板，限制转发范围</strong></summary>
 
 ![校内电脑的 OpenSSH 服务配置、主机密钥权限和防火墙设置](docs/preview/page-3.png)
 
 </details>
 
-<details>
+<details open>
 <summary><strong>第 4 页　在 VS Code 登录并验证连接</strong></summary>
 
 ![本机 SSH 配置、首次连接验证和常见问题排查](docs/preview/page-4.png)
