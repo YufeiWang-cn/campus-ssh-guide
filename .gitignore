@@ -1,0 +1,8 @@
+# Only publish the reviewed documentation. Keep personal configuration local.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/guide.md
+!/docs/guide.pdf
