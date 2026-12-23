@@ -1,10 +1,11 @@
-# Only publish the reviewed documentation. Keep personal configuration local.
+# Only publish the reviewed guide and setup script. Keep personal configuration local.
 /*
 !/.gitignore
 !/README.md
 !/docs/
 /docs/*
 !/docs/guide.md
+!/docs/tailscale.md
 !/docs/guide.pdf
 !/docs/preview/
 /docs/preview/*
@@ -14,3 +15,6 @@
 !/docs/preview/page-2.png
 !/docs/preview/page-3.png
 !/docs/preview/page-4.png
+!/scripts/
+/scripts/*
+!/scripts/Setup-UU.ps1
